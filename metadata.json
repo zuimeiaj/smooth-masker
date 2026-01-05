@@ -1,0 +1,5 @@
+{
+  "name": "Static Masker - Standalone Masking Tool",
+  "description": "A pure client-side tool for image recoloring and masking using Canvas algorithms.",
+  "requestFramePermissions": []
+}
